@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Remotes -->
+  <remote fetch="https://codeberg.org/" name="cb" revision="lineage-22.2" />
+  <!-- Trees -->
+  <project name="lonelystar9x/android_device_xiaomi_fuxi" path="device/xiaomi/fuxi" remote="github" revision="Lunaris16.2" clone-depth="1" />
+  <project name="lonelystar9x/android_device_xiaomi_sm8550-common" path="device/xiaomi/sm8550-common" remote="github" revision="Lunaris16.2" clone-depth="1" />
+  <!-- Kernel -->
+  <project name="lonelystar9x/android_kernel_xiaomi_sm8550" path="kernel/xiaomi/sm8550" remote="github" revision="16.2" clone-depth="1" />
+  <project name="LineageOS/android_kernel_xiaomi_sm8550-modules" path="kernel/xiaomi/sm8550-modules" remote="github" revision="lineage-23.2" clone-depth="1" />
+  <project name="lonelystar9x/android_kernel_xiaomi_sm8550-devicetrees" path="kernel/xiaomi/sm8550-devicetrees" remote="github" revision="lineage-23.2" clone-depth="1" />
+  <!-- Vendor -->
+  <project name="lonelystar9x/proprietary_vendor_xiaomi_fuxi" path="vendor/xiaomi/fuxi" remote="github" revision="lineage-23.2" clone-depth="1" />
+  <project name="lonelystar9x/proprietary_vendor_xiaomi_sm8550-common" path="vendor/xiaomi/sm8550-common" remote="github" revision="Lunaris16.2" clone-depth="1" />
+  <!-- Xiaomi hardware -->
+  <project name="lonelystar9x/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="16.2" clone-depth="1" />
+  <!-- Xiaomi camera -->
+  <project name="lonelystar9x/vendor_xiaomi_camera" path="vendor/xiaomi/camera" remote="github" revision="lineage-23.2" clone-depth="1" />
+</manifest>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
